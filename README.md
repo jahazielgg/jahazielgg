@@ -93,6 +93,17 @@ Proyecto colaborativo de navegación indoor. Procesamiento de planos, reconstruc
 
 [Organización](https://github.com/arquitecturas-software-emergentes-9061) · [Structural Mapping](https://github.com/jahazielgg/rumbo-platform) · [Mi PR de analítica](https://github.com/arquitecturas-software-emergentes-9061/rumbo-web-application/pull/35)
 
+### 🛒 IN-Market — Agentic Commerce
+
+Proyecto independiente que transforma intenciones de compra en propuestas verificables y acciones autorizadas. Agentes con herramientas MCP, validación determinística, mandatos firmados y un sandbox de proveedores simulados.
+
+![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
+![MCP](https://img.shields.io/badge/MCP-111111?style=flat-square)
+![DDD](https://img.shields.io/badge/DDD-49678D?style=flat-square)
+![Ed25519](https://img.shields.io/badge/Ed25519-49678D?style=flat-square)
+
+[Engineering Case Study](showcases/in-market/README.md)
+
 ### 🖐️ Experimentos y herramientas
 
 | Proyecto | Ingeniería |
